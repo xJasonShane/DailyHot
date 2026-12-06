@@ -19,7 +19,7 @@
     "pinia-plugin-persistedstate": "^3.2.3",
     "sass": "^1.80.6",
     "scrollreveal": "^4.0.9",
-    "terser": "^5.36.0",
+    "terser": "^5.51.3",
     "vue": "^3.5.12",
     "vue-router": "^4.4.5",
     "vuedraggable": "^4.1.0"
@@ -29,7 +29,7 @@
     "naive-ui": "^2.40.1",
     "unplugin-auto-import": "^0.12.2",
     "unplugin-vue-components": "^0.22.12",
-    "vite": "^6.4.3",
+    "vite": "^6.4.5",
     "vite-plugin-pwa": "^0.14.7"
   }
 }
